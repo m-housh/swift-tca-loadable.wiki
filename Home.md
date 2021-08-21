@@ -7,7 +7,7 @@
     Represents common actions that can be taken on lists.
   - [LoadableForEachAction](./LoadableForEachAction):
     Represents the actions taken on a loadable for each view.
-  - [LoadableListViewAction](./LoadableListViewAction):
+  - [LoadableListAction](./LoadableListAction):
     Represents the actions that can be taken on a loadable list view.
   - [LoadablePickerAction](./LoadablePickerAction):
     Represents the actions take by a loadable picker view.
@@ -27,9 +27,9 @@
     A loadable list view that gives the caller access to a `ForEachStore`, once the elements have loaded.
   - [LoadableListEnvironment](./LoadableListEnvironment):
     Represents the environment for a loadable list.
-  - [LoadableListViewState](./LoadableListViewState):
+  - [LoadableListState](./LoadableListState):
     Represents the state of a loadable list view.
-  - [LoadableListView](./LoadableListView):
+  - [LoadableList](./LoadableList):
     A loadable view that shows a list of items once they've been loaded.
   - [LoadablePickerState](./LoadablePickerState):
     Represents the state of a loadable picker view.
@@ -58,8 +58,8 @@
   - [LoadableForEachStoreActionFor](./LoadableForEachStoreActionFor):
     Convenience for when the element is `Identifiable`.
   - [LoadableListEnvironmentFor](./LoadableListEnvironmentFor)
-  - [LoadableListViewStateFor](./LoadableListViewStateFor)
-  - [LoadableListViewActionFor](./LoadableListViewActionFor)
+  - [LoadableListStateFor](./LoadableListStateFor)
+  - [LoadableListActionFor](./LoadableListActionFor)
   - [LoadablePickerStateFor](./LoadablePickerStateFor)
   - [LoadablePickerActionFor](./LoadablePickerActionFor)
   - [LoadableActionsFor](./LoadableActionsFor)

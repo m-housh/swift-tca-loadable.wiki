@@ -402,8 +402,8 @@ Enhances a reducer with loadable list actions.
 
 ``` swift
 public func loadableList<Element, Failure>(
-    state: WritableKeyPath<State, LoadableListViewState<Element, Failure>>,
-    action: CasePath<Action, LoadableListViewAction<Element, Failure>>
+    state: WritableKeyPath<State, LoadableListState<Element, Failure>>,
+    action: CasePath<Action, LoadableListAction<Element, Failure>>
   ) -> Reducer 
 ```
 
@@ -421,8 +421,8 @@ Enhances a reducer with loadable list actions.
 
 ``` swift
 public func loadableList<Element, Failure>(
-    state: WritableKeyPath<State, LoadableListViewStateFor<Element, Failure>>,
-    action: CasePath<Action, LoadableListViewActionFor<Element, Failure>>,
+    state: WritableKeyPath<State, LoadableListStateFor<Element, Failure>>,
+    action: CasePath<Action, LoadableListActionFor<Element, Failure>>,
     environment: @escaping (Environment) -> LoadableListEnvironmentFor<Element, Failure>
   ) -> Reducer where Failure: Equatable, Failure: Error 
 ```
