@@ -43,7 +43,7 @@ extension LoadableListViewEnvironment where Element == User, LoadRequest == Empt
 let usersPickerReducer = Reducer<
    LoadablePickerState<User, LoadError>,
    LoadablePickerAction<User, LoadError>,
-   LoadableListViewEnvironmentFor<User, EmptyLoadRequest, LoadError>
+   LoadablePickerEnvironmentFor<User, LoadError>
 >.empty
   .loadablePicker(
      state: \.self,

@@ -31,6 +31,8 @@
     Represents the state of a loadable list view.
   - [LoadableList](./LoadableList):
     A loadable view that shows a list of items once they've been loaded.
+  - [LoadablePickerEnvironment](./LoadablePickerEnvironment):
+    Represents the environment for a loadable list.
   - [LoadablePickerState](./LoadablePickerState):
     Represents the state of a loadable picker view.
   - [LoadablePicker](./LoadablePicker):
@@ -60,6 +62,7 @@
   - [LoadableListEnvironmentFor](./LoadableListEnvironmentFor)
   - [LoadableListStateFor](./LoadableListStateFor)
   - [LoadableListActionFor](./LoadableListActionFor)
+  - [LoadablePickerEnvironmentFor](./LoadablePickerEnvironmentFor)
   - [LoadablePickerStateFor](./LoadablePickerStateFor)
   - [LoadablePickerActionFor](./LoadablePickerActionFor)
   - [LoadableActionsFor](./LoadableActionsFor)

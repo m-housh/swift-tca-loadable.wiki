@@ -109,7 +109,7 @@ Enhances a reducer with loadable picker actions.
 public func loadablePicker<Element, Id: Hashable, Failure: Error>(
     state: WritableKeyPath<State, LoadablePickerState<Element, Id, Failure>>,
     action: CasePath<Action, LoadablePickerAction<Element, Id, Failure>>,
-    environment: @escaping (Environment) -> LoadableListEnvironment<
+    environment: @escaping (Environment) -> LoadablePickerEnvironment<
       Element, EmptyLoadRequest, Failure
     >
   ) -> Reducer 

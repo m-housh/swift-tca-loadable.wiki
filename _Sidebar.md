@@ -20,6 +20,7 @@
   - [LoadableListState](./LoadableListState)
   - [LoadablePicker](./LoadablePicker)
   - [LoadablePickerAction](./LoadablePickerAction)
+  - [LoadablePickerEnvironment](./LoadablePickerEnvironment)
   - [LoadablePickerState](./LoadablePickerState)
   - [LoadableView](./LoadableView)
   - [User](./User)
@@ -45,6 +46,7 @@
   - [LoadableListEnvironmentFor](./LoadableListEnvironmentFor)
   - [LoadableListStateFor](./LoadableListStateFor)
   - [LoadablePickerActionFor](./LoadablePickerActionFor)
+  - [LoadablePickerEnvironmentFor](./LoadablePickerEnvironmentFor)
   - [LoadablePickerStateFor](./LoadablePickerStateFor)
 
 </details>
